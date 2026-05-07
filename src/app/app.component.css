@@ -1,0 +1,206 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  background: #f5f6f8;
+  color: #24364b;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.topbar {
+  height: 64px;
+  background: #ffffff;
+  border-bottom: 1px solid #dfe5ec;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #2f4057;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.nav-item.active {
+  font-weight: 600;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #51677d;
+  font-size: 14px;
+}
+
+.content {
+  padding: 28px 22px;
+}
+
+.page-header {
+  margin-bottom: 28px;
+}
+
+.page-header h1 {
+  font-size: 24px;
+  margin: 0 0 8px 0;
+  color: #27384a;
+}
+
+.page-header p {
+  margin: 0 0 4px 0;
+  color: #5e7188;
+  font-size: 14px;
+}
+
+.page-header strong {
+  font-size: 16px;
+  color: #111827;
+}
+
+.form-card {
+  background: #ffffff;
+  border-radius: 4px;
+  padding: 26px 18px;
+  margin-bottom: 0;
+  border: 1px solid #e5e9ef;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.form-card h2 {
+  margin: 0 0 18px 0;
+  font-size: 18px;
+  color: #24364b;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 130px;
+  gap: 14px;
+  align-items: end;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field label {
+  font-size: 13px;
+  color: #53687f;
+}
+
+.field input {
+  width: 100%;
+  height: 42px;
+}
+
+.button-area {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.button-area button {
+  height: 42px;
+  width: 120px;
+}
+
+.table-card {
+  background: #ffffff;
+  border-radius: 0 0 12px 12px;
+  overflow: hidden;
+  border: 1px solid #e5e9ef;
+  border-top: none;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+:host ::ng-deep .wp-table .p-datatable-thead > tr > th {
+  background: #e9edf2;
+  color: #53677f;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 15px 20px;
+  border: none;
+}
+
+:host ::ng-deep .wp-table .p-datatable-tbody > tr > td {
+  padding: 20px;
+  color: #26394e;
+  border-color: #e3e7ec;
+  font-size: 15px;
+}
+
+:host ::ng-deep .wp-table .p-datatable-tfoot > tr > td {
+  padding: 18px 20px;
+  background: #ffffff;
+  border-color: #e3e7ec;
+  color: #26394e;
+}
+
+.edit-btn {
+  color: #0d6efd !important;
+}
+
+.delete-btn {
+  color: #dc3545 !important;
+}
+
+.tax-badge {
+  display: inline-block;
+  background: #ffe8a3;
+  color: #9a5b00;
+  padding: 4px 10px;
+  border-radius: 7px;
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .button-area {
+    justify-content: flex-start;
+  }
+
+  .nav-left {
+    gap: 14px;
+  }
+
+  .nav-item {
+    font-size: 13px;
+  }
+}.edit-btn {
+  color: #0d6efd !important;
+}
+
+.delete-btn {
+  color: #dc3545 !important;
+}
+
+:host ::ng-deep .p-button {
+  font-size: 14px;
+}
